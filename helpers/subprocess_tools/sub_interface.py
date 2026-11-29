@@ -66,7 +66,7 @@ def run_sub_interface():
         interface_info["routes"]=[]
 
         for route in route_result:
-            if route["dev"] == interface_info["name"]:
+            if route.get("dev") == interface_info["name"]:
 
                 route_info = {}
 
@@ -77,8 +77,8 @@ def run_sub_interface():
                 interface_info["routes"].append(route_info)
 
         network_data["interface"].append(interface_info)
-    #print(json.dumps(network_data,indent=4))
+    
 
     return network_data
 
-#run_sub_interface()
+
