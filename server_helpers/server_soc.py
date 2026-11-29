@@ -1,4 +1,6 @@
 import socket
+from server_helpers.messages import make_message, read_message
+from helpers.subprocess_tools.sub_interface import run_sub_interface
 
 def runserver(serverPort):
     serverSock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -10,18 +12,12 @@ def runserver(serverPort):
         connectSock, clientAddr = serverSock.accept()
         print( "Connection from", clientAddr)
 
-        # read filename received from client
-        filename = connectSock.recv(1024).decode('utf-8')
-        
-        # Fetch data from image file    
-        fin = open(filename, "rb")
-        dataOutBytes = fin.read()
-        fin.close()
-        print("num bytes sent", len(dataOutBytes))
-        
-        # Send data to client   
-        connectSock.sendall(dataOutBytes)
 
+        msg_type, request, length = read_message(connectSock)
+        data =run_sub_interface()
+        connectSock.sendall(make_message(2, data))
+
+        
         # close socket
         connectSock.close()
 
