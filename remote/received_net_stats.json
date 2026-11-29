@@ -1,0 +1,173 @@
+{
+  "hostname": "UbuntuGav",
+  "interface": [
+    {
+      "name": "lo",
+      "mtu": 65536,
+      "mac": "00:00:00:00:00:00",
+      "flags": [
+        "LOOPBACK",
+        "UP",
+        "LOWER_UP"
+      ],
+      "state": "UNKNOWN",
+      "ip_addresses": [
+        {
+          "family": "inet",
+          "local": "127.0.0.1",
+          "prefixlen": 8
+        },
+        {
+          "family": "inet6",
+          "local": "::1",
+          "prefixlen": 128
+        }
+      ],
+      "routes": []
+    },
+    {
+      "name": "enp0s3",
+      "mtu": 1500,
+      "mac": "08:00:27:93:1c:a4",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST",
+        "UP",
+        "LOWER_UP"
+      ],
+      "state": "UP",
+      "ip_addresses": [
+        {
+          "family": "inet",
+          "local": "10.0.2.15",
+          "prefixlen": 24
+        },
+        {
+          "family": "inet6",
+          "local": "fd17:625c:f037:2:a00:27ff:fe93:1ca4",
+          "prefixlen": 64
+        },
+        {
+          "family": "inet6",
+          "local": "fe80::a00:27ff:fe93:1ca4",
+          "prefixlen": 64
+        }
+      ],
+      "routes": [
+        {
+          "destination": "default",
+          "gateway": "10.0.2.2",
+          "protocol": "dhcp"
+        },
+        {
+          "destination": "10.0.2.0/24",
+          "gateway": null,
+          "protocol": "kernel"
+        }
+      ]
+    },
+    {
+      "name": "ovs-system",
+      "mtu": 1500,
+      "mac": "fe:5a:59:b0:63:19",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    },
+    {
+      "name": "enp0s8",
+      "mtu": 1500,
+      "mac": "08:00:27:d0:f7:68",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST",
+        "UP",
+        "LOWER_UP"
+      ],
+      "state": "UP",
+      "ip_addresses": [
+        {
+          "family": "inet",
+          "local": "192.168.56.101",
+          "prefixlen": 24
+        },
+        {
+          "family": "inet6",
+          "local": "fe80::d6ea:ce90:721:eedc",
+          "prefixlen": 64
+        }
+      ],
+      "routes": [
+        {
+          "destination": "192.168.56.0/24",
+          "gateway": null,
+          "protocol": "kernel"
+        }
+      ]
+    },
+    {
+      "name": "s4",
+      "mtu": 1500,
+      "mac": "3e:4a:21:ae:42:4d",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    },
+    {
+      "name": "s1",
+      "mtu": 1500,
+      "mac": "96:3f:18:a7:c9:45",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    },
+    {
+      "name": "s3",
+      "mtu": 1500,
+      "mac": "c6:14:63:05:52:4a",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    },
+    {
+      "name": "s5",
+      "mtu": 1500,
+      "mac": "b2:dd:a1:be:48:49",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    },
+    {
+      "name": "s2",
+      "mtu": 1500,
+      "mac": "fe:7b:38:f5:f9:40",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST"
+      ],
+      "state": "DOWN",
+      "ip_addresses": [],
+      "routes": []
+    }
+  ]
+}
